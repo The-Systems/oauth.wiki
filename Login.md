@@ -1,4 +1,4 @@
-Login API
+``Login API
 (Need: ClientID, ClientSecret, (Scope, URI))
 
 Leite den User auf 
@@ -8,7 +8,7 @@ Du erhälst in der URL ?code=CODE
 
 AccessToken erstellen:
 
-` $token_request = "https://oauth.the-systems.eu/token.php";
+        $token_request = "https://oauth.the-systems.eu/token.php";
         $token = curl_init();
         curl_setopt_array($token, array(
             CURLOPT_URL => $token_request,
@@ -23,7 +23,7 @@ AccessToken erstellen:
         ));
         curl_setopt($token, CURLOPT_RETURNTRANSFER, true);
         $resp = json_decode(curl_exec($token));
-        curl_close($token);`
+        curl_close($token);
 
 Erhälst Accesstoken und Refreshtoken
 
